@@ -159,6 +159,34 @@
 
 ---
 
+# 💼 CodeAlpha Internship
+
+<table>
+<tr>
+<td colspan="2">
+<img src="./assets/codealpha-header.svg" width="100%" alt="CodeAlpha AI internship: 4 tasks completed"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/yasmeenmh90-beep/CodeAlpha_LanguageTranslationTool"><img src="./assets/codealpha-lingua-translation.svg" width="100%" alt="LINGUA AI: language translation tool with 25 languages, 5 engines and 63 passing backend tests"/></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/yasmeenmh90-beep/CodeAlpha_FAQ_Chatbot"><img src="./assets/codealpha-querymind-faq.svg" width="100%" alt="QueryMind AI: FAQ chatbot using NLTK, TF-IDF and optional Sentence Transformer retrieval"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/yasmeenmh90-beep/CodeAlpha_MusicGenerationWithAI"><img src="./assets/codealpha-sonata-music.svg" width="100%" alt="SonataAI: PyTorch LSTM music generation with a React music studio"/></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/yasmeenmh90-beep/CodeAlpha_ObjectDetectionAndTracking"><img src="./assets/codealpha-visiontrack-detection.svg" width="100%" alt="VisionTrack AI: YOLO11 object detection and tracking with a custom model at 0.92 mAP50"/></a>
+</td>
+</tr>
+</table>
+
+---
+
 # ⭐ Featured AI Projects
 
 <table>
